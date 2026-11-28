@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Rescue</title>
+    <link rel="stylesheet" href="">
+</head>
+
+<body>
+
+    <div>
+        <button type="button" onclick="goBack('index.html')">
+            <img src="../images/back.png" alt="back">
+        </button>
+        <div>
+            <button type="button" onclick="goToPage('index.html')">
+                <img src="../images/home.png" alt="home">
+            </button>
+            <button type="button" onclick="goToPage('leaderboard.html')">
+                <img src="../images/star.png" alt="star">
+            </button>
+            <button type="button" onclick="openInstructions()">
+                <img src="../images/question.png" alt="question">
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Kitchen Categories -->
+    <div>
+        <h3>Welcome, <strong>Chef</strong>!</h3>
+        <h4>Please select a kitchen to begin your shift.</h4>
+
+        <section aria-label="Kitchen Categories">
+            <button type="button" onclick="selectKitchen('italian')">
+                <h2>ITALIAN KITCHEN</h2>
+                <img src="../images/italian.jpg" alt="Italian Kitchen">
+                <h3>READY FOR SHIFT</h3>
+            </button>
+
+            <button type="button" onclick="selectKitchen('asian')">
+                <h2>ASIAN FUSION</h2>
+                <img src="../images/asian.jpg" alt="Asian Fusion Kitchen">
+                <h3>READY FOR SHIFT</h3>
+            </button>
+
+            <button type="button" onclick="selectKitchen('bakery')">
+                <h2>BAKERY & CAFÉ</h2>
+                <img src="../images/baked.jpg" alt="Bakery and Café">
+                <h3>READY FOR SHIFT</h3>
+            </button>
+        </section>
+    </div>
+
+</body>
+
+</html>

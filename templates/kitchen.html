@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kitchen Rescue</title>
+    <link rel="stylesheet" href="" />
+</head>
+
+<body>
+    <div>
+        <button type="button" onclick="goBack('index.html')">
+            <img src="../images/back.png" alt="back" />
+        </button>
+        <div>
+            <button type="button" onclick="goToPage('index.html')">
+                <img src="../images/home.png" alt="home" />
+            </button>
+            <button type="button" onclick="goToPage('leaderboard.html')">
+                <img src="../images/star.png" alt="star" />
+            </button>
+            <button type="button" onclick="openInstructions()">
+                <img src="../images/question.png" alt="question" />
+            </button>
+        </div>
+    </div>
+    <div>
+        <div>
+            <span>Score: <strong>0</strong></span>
+        </div>
+
+        <div>
+            <div>
+                <span>Waste: <strong>0/3</strong></span>
+                <div aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Kitchen Workspace -->
+    <div>
+        <p>Welcome to the <strong></strong> Kitchen</p>
+        <div>
+            <div>
+                <!-- PERSON 2: Populate checklist items for the active dish -->
+                <aside aria-label="Ingredients Checklist">
+                    <h4>DISH: <span>MARGHERITA PIZZA (Person 2)</span></h4>
+                    <h5>INGREDIENTS</h5>
+                    <ul>
+                        <li>Dough (Person 2)</li>
+                        <li>Tomato Sauce (Person 2)</li>
+                        <li>abc (Person 2)</li>
+                        <li>abcgsg (Person 2)</li>
+                        <li>Baasasnana (Person 2)</li>
+                        <li>? (Person 2)</li>
+                    </ul>
+                </aside>
+
+                <!-- missing ingredient -->
+                <section aria-label="Active Dish">
+
+                    <div>
+                        <img src="" alt="(Person 2)" />
+                    </div>
+                </section>
+            </div>
+
+            <!-- PERSON 2: Render ingredient choice buttons & handle selection state -->
+            <div>
+                <div role="group" aria-label="Ingredient Choices">
+                    <button type="button">
+                        <img src="" alt="Sugar">
+                        <span>SUGAR (Person 2)</span>
+                    </button>
+                    <button type="button">
+                        <img src="" alt="Mozzarella">
+                        <span>MOZZARELLA (Person 2)</span>
+                    </button>
+                    <button type="button">
+                        <img src="" alt="Egg">
+                        <span>EGG (Person 2)</span>
+                    </button>
+                    <button type="button">
+                        <img src="" alt="Banana">
+                        <span>BANANA (Person 2)</span>
+                    </button>
+                </div>
+
+                <div >
+                    <button type="button">
+                        BAKE DISH!
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
