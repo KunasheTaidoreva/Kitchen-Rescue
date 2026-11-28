@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Rescue</title>
+    <link rel="stylesheet" href="" />
+</head>
+
+<body>
+
+    <div>
+        <button type="button" onclick="goBack('index.html')">
+            <img src="../images/back.png" alt="back">
+        </button>
+        <div>
+            <button type="button" onclick="goToPage('index.html')">
+                <img src="../images/home.png" alt="home">
+            </button>
+            <button type="button" onclick="goToPage('leaderboard.html')">
+                <img src="../images/star.png" alt="star">
+            </button>
+            <button type="button" onclick="openInstructions()">
+                <img src="../images/question.png" alt="question">
+            </button>
+        </div>
+    </div>
+
+    <!-- top 5 Leaderboard -->
+    <main>
+        <h1>SHIFT COMPLETE!</h1>
+
+        <!-- PERSON 2: Final score and food waste values come from shift game logic / sessionStorage -->
+        <section aria-label="Shift Summary">
+            <div>
+                <h2>YOUR FINAL SCORE</h2>
+                <span>00450</span>
+            </div>
+
+            <div>
+                <h2>
+                    FOOD WASTE SUMMARY <span><span>1</span>/3</span>
+                </h2>
+                <div>
+                    <!-- PERSON 2: Update strike boxes based on final waste count -->
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PERSON 3 (with Person 2 passing latest score): Populate Top 5 Junior Chefs rows from backend/storage -->
+        <section aria-label="Top 5 Junior Chefs">
+            <h2>TOP 5 JUNIOR CHEFS</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>RANK</th>
+                        <th>NAME</th>
+                        <th>SCORE</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Should be populated dynamically by Person 3 (backend/database) -->
+                    <tr>
+                        <td>1 (Person 3)</td>
+                        <td>ABC (Person 3)</td>
+                        <td>750 (Person 3)</td>
+                    </tr>
+                    <tr>
+                        <td>2 (Person 3)</td>
+                        <td>ABC (Person 3)</td>
+                        <td>500 (Person 3)</td>
+                    </tr>
+                    <tr>
+                        <td>3 (Person 3)</td>
+                        <td>YOU (Person 2/3)</td>
+                        <td>450 (Person 2/3)</td>
+                    </tr>
+                    <tr>
+                        <td>4 (Person 3)</td>
+                        <td>ABC (Person 3)</td>
+                        <td>300 (Person 3)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <div>
+            <button type="button" onclick="goToPage('kitchenhub.html')">PLAY AGAIN</button>
+        </div>
+    </main>
+</body>
+
+</html>

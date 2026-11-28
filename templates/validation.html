@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Rescue</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <div>
+        <button type="button" onclick="goBack('index.html')">
+            <img src="../images/back.png" alt="back">
+        </button>
+        <div>
+            <button type="button" onclick="goToPage('index.html')">
+                <img src="../images/home.png" alt="home">
+            </button>
+        </div>
+    </div>
+
+    <div>
+        <div>
+            <label>Chef Name:</label>
+            <input type="text" placeholder="Enter your name">
+        </div>
+
+        <div>
+            <label>Chef Age:</label>
+            <input type="number" placeholder="Enter your age" min="1" max="120">
+        </div>
+
+        <p></p>
+
+        <button type="button" onclick="validateChef()">Start Shift</button>
+    </div>
+
+</body>
+
+</html>
