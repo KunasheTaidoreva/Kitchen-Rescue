@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Rescue</title>
+     <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body class="kitchenhub-body">
+
+    <div class="top-bar">
+        <button type="button" onclick="goBack('index.html')" class="icon-btn">
+            <img src="../images/back.png" alt="back">
+        </button>
+        <div>
+            <button type="button" onclick="goToPage('index.html')" class="icon-btn">
+                <img src="../images/home.png" alt="home">
+            </button>
+            <button type="button" onclick="goToPage('leaderboard.html')" class="icon-btn">
+                <img src="../images/star.png" alt="star">
+            </button>
+            <button type="button" onclick="openInstructions()" class="icon-btn">
+                <img src="../images/question.png" alt="question">
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Kitchen Categories -->
+<!-- Main Kitchen Categories -->
+    <div class="hub-container">
+        <h3 class="chef-greeting">Welcome, <strong id="chef-greeting">Chef</strong>!</h3>
+        <h4>Please select a kitchen to begin your shift.</h4>
+
+        <section class="kitchen-grid" aria-label="Kitchen Categories">
+            <button type="button" class="kitchen-card" onclick="selectKitchen('italian')">
+                <h2>ITALIAN KITCHEN</h2>
+                <img src="../images/italian.jpg" alt="Italian Kitchen" class="kitchen-img">
+                <h3>READY FOR SHIFT</h3>
+            </button>
+
+            <button type="button" class="kitchen-card" onclick="selectKitchen('asian')">
+                <h2>ASIAN FUSION</h2>
+                <img src="../images/asian.jpg" alt="Asian Fusion Kitchen" class="kitchen-img">
+                <h3>READY FOR SHIFT</h3>
+            </button>
+
+            <button type="button" class="kitchen-card" onclick="selectKitchen('bakery')">
+                <h2>BAKERY & CAFÉ</h2>
+                <img src="../images/baked.jpg" alt="Bakery and Café" class="kitchen-img">
+                <h3>READY FOR SHIFT</h3>
+            </button>
+        </section>
+    </div>
+
+    <!-- Instructions Pop-up Modal (Shows automatically on load) -->
+    <dialog id="instructions-popup" class="common-popup">
+        <div>
+            <button type="button" onclick="closeInstructions()" aria-label="Close Instructions">X</button>
+            <h2>INSTRUCTIONS</h2>
+            <p>Welcome to Kitchen Rescue! Choose a kitchen to begin your shift.</p>
+            <ul>
+                <li>Each shift has <strong>5 dishes</strong> waiting to be rescued.</li>
+                <li>Look at the ingredients already on the counter and pick the <strong>1 missing ingredient</strong>.</li>
+                <li>Click <strong>Bake Dish!</strong> to earn points and learn a zero-waste eco tip.</li>
+                <li>Be careful—<strong>3 wrong ingredients</strong> fill the Waste Meter and end your shift!</li>
+            </ul>
+            <div>
+                <img src="" alt="image">
+                <p>Cut food waste, save ingredients, and aim for the Top 5 Leaderboard!</p>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="../static/js/app.js"></script>
+</body>
+</html>

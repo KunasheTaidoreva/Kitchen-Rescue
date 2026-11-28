@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Rescue</title>
+    <link rel="stylesheet" href="../static/css/style.css" />
+</head>
+<body class="kitchenhub-body winner-bg">
+
+    <div class="top-bar">
+        <button type="button" onclick="goBack('index.html')" class="icon-btn">
+            <img src="../images/back.png" alt="back">
+        </button>
+        <div class="top-bar-buttons">
+            <button type="button" onclick="goToPage('index.html')" class="icon-btn">
+                <img src="../images/home.png" alt="home">
+            </button>
+            <button type="button" onclick="goToPage('leaderboard.html')" class="icon-btn">
+                <img src="../images/star.png" alt="star">
+            </button>
+            <button type="button" onclick="openInstructions()" class="icon-btn">
+                <img src="../images/question.png" alt="question">
+            </button>
+        </div>
+    </div>
+
+<!-- top 5 Leaderboard -->
+    <main class="end-screen">
+        <h1 class="shift-banner">SHIFT COMPLETE!</h1>
+
+        <!-- PERSON 2: Final score and food waste values come from shift game logic / sessionStorage -->
+        <section class="summary-row" aria-label="Shift Summary">
+            <div class="summary-box">
+                <h2 class="summary-title">YOUR FINAL SCORE</h2>
+                <span id="final-score" class="score-badge">00450</span>
+            </div>
+
+            <div class="summary-box">
+                <h2 class="summary-title">
+                    FOOD WASTE SUMMARY <span class="waste-count-text"><span id="final-waste">1</span>/3</span>
+                </h2>
+                <div id="waste-summary-boxes" class="waste-slots">
+                    <!-- PERSON 2: Update strike boxes based on final waste count -->
+                    <span class="waste-slot filled"></span>
+                    <span class="waste-slot"></span>
+                    <span class="waste-slot"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PERSON 3 (with Person 2 passing latest score): Populate Top 5 Junior Chefs rows from backend/storage -->
+        <section class="leaderboard-card" aria-label="Top 5 Junior Chefs">
+            <h2 class="leaderboard-title">TOP 5 JUNIOR CHEFS</h2>
+            <table class="leaderboard-table">
+                <thead>
+                    <tr>
+                        <th>RANK</th>
+                        <th>NAME</th>
+                        <th>SCORE</th>
+                    </tr>
+                </thead>
+                <tbody id="leaderboard-rows">
+                    <!-- Should be populated dynamically by Person 3 (backend/database) -->
+                    <tr>
+                        <td>1 (Person 3)</td>
+                        <td>ABC (Person 3)</td>
+                        <td>750 (Person 3)</td>
+                    </tr>
+                    <tr>
+                        <td>2 (Person 3)</td>
+                        <td>ABC (Person 3)</td>
+                        <td>500 (Person 3)</td>
+                    </tr>
+                    <tr class="current-player">
+                        <td>3 (Person 3)</td>
+                        <td>YOU (Person 2/3)</td>
+                        <td>450 (Person 2/3)</td>
+                    </tr>
+                    <tr>
+                        <td>4 (Person 3)</td>
+                        <td>ABC (Person 3)</td>
+                        <td>300 (Person 3)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <div>
+            <button type="button" class="play-again-btn" onclick="goToPage('kitchenhub.html')">PLAY AGAIN</button>
+        </div>
+    </main>
+
+    <script src="../static/js/app.js"></script>
+</body>
+</html>
