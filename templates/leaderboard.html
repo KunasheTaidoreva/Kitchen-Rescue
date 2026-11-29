@@ -5,56 +5,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kitchen Rescue</title>
-    <link rel="stylesheet" href="" />
+    <link rel="stylesheet" href="../static/css/style.css" />
 </head>
 
-<body>
+<body class="kitchenhub-body winner-bg">
 
-    <div>
-        <button type="button" onclick="goBack('index.html')">
+    <div class="top-bar">
+        <button type="button" onclick="goBack('index.html')" class="icon-btn">
             <img src="../images/back.png" alt="back">
         </button>
-        <div>
-            <button type="button" onclick="goToPage('index.html')">
+        <div class="top-bar-buttons">
+            <button type="button" onclick="goToPage('index.html')" class="icon-btn">
                 <img src="../images/home.png" alt="home">
             </button>
-            <button type="button" onclick="goToPage('leaderboard.html')">
+            <button type="button" onclick="goToPage('leaderboard.html')" class="icon-btn">
                 <img src="../images/star.png" alt="star">
             </button>
-            <button type="button" onclick="openInstructions()">
+            <button type="button" onclick="openInstructions()" class="icon-btn">
                 <img src="../images/question.png" alt="question">
             </button>
         </div>
     </div>
 
     <!-- top 5 Leaderboard -->
-    <main>
-        <h1>SHIFT COMPLETE!</h1>
+    <main class="end-screen">
+        <h1 class="shift-banner">SHIFT COMPLETE!</h1>
 
         <!-- PERSON 2: Final score and food waste values come from shift game logic / sessionStorage -->
-        <section aria-label="Shift Summary">
-            <div>
-                <h2>YOUR FINAL SCORE</h2>
-                <span>00450</span>
+        <section class="summary-row" aria-label="Shift Summary">
+            <div class="summary-box">
+                <h2 class="summary-title">YOUR FINAL SCORE</h2>
+                <span id="final-score" class="score-badge">00450</span>
             </div>
 
-            <div>
-                <h2>
-                    FOOD WASTE SUMMARY <span><span>1</span>/3</span>
+            <div class="summary-box">
+                <h2 class="summary-title">
+                    FOOD WASTE SUMMARY <span class="waste-count-text"><span id="final-waste">1</span>/3</span>
                 </h2>
-                <div>
+                <div id="waste-summary-boxes" class="waste-slots">
                     <!-- PERSON 2: Update strike boxes based on final waste count -->
-                    <span></span>
-                    <span></span>
-                    <span></span>
+                    <span class="waste-slot filled"></span>
+                    <span class="waste-slot"></span>
+                    <span class="waste-slot"></span>
                 </div>
             </div>
         </section>
 
         <!-- PERSON 3 (with Person 2 passing latest score): Populate Top 5 Junior Chefs rows from backend/storage -->
-        <section aria-label="Top 5 Junior Chefs">
-            <h2>TOP 5 JUNIOR CHEFS</h2>
-            <table>
+        <section class="leaderboard-card" aria-label="Top 5 Junior Chefs">
+            <h2 class="leaderboard-title">TOP 5 JUNIOR CHEFS</h2>
+            <table class="leaderboard-table">
                 <thead>
                     <tr>
                         <th>RANK</th>
@@ -62,7 +62,7 @@
                         <th>SCORE</th>
                     </tr>
                 </thead>
-                <tbody>
+                <tbody id="leaderboard-rows">
                     <!-- Should be populated dynamically by Person 3 (backend/database) -->
                     <tr>
                         <td>1 (Person 3)</td>
@@ -74,7 +74,7 @@
                         <td>ABC (Person 3)</td>
                         <td>500 (Person 3)</td>
                     </tr>
-                    <tr>
+                    <tr class="current-player">
                         <td>3 (Person 3)</td>
                         <td>YOU (Person 2/3)</td>
                         <td>450 (Person 2/3)</td>
@@ -89,9 +89,11 @@
         </section>
 
         <div>
-            <button type="button" onclick="goToPage('kitchenhub.html')">PLAY AGAIN</button>
+            <button type="button" class="play-again-btn" onclick="goToPage('kitchenhub.html')">PLAY AGAIN</button>
         </div>
     </main>
+
+    <script src="../static/js/app.js"></script>
 </body>
 
 </html>

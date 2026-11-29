@@ -8,35 +8,47 @@
     <link rel="stylesheet" href="../static/css/style.css">
 </head>
 
-<body>
+<body class="validation-body">
 
-    <div>
-        <button type="button" onclick="goBack('index.html')">
+    <div class="top-bar">
+        <button type="button" onclick="goBack('index.html')" class="icon-btn">
             <img src="../images/back.png" alt="back">
         </button>
         <div>
-            <button type="button" onclick="goToPage('index.html')">
+            <button type="button" onclick="goToPage('index.html')" class="icon-btn">
                 <img src="../images/home.png" alt="home">
             </button>
         </div>
     </div>
 
-    <div>
-        <div>
-            <label>Chef Name:</label>
-            <input type="text" placeholder="Enter your name">
+    <div class="chef-form">
+        <div class="form-group">
+            <label for="chef-name">Chef Name:</label>
+            <input type="text" id="chef-name" placeholder="Enter your name">
         </div>
 
-        <div>
-            <label>Chef Age:</label>
-            <input type="number" placeholder="Enter your age" min="1" max="120">
+        <div class="form-group">
+            <label for="chef-age">Chef Age:</label>
+            <input type="number" id="chef-age" placeholder="Enter your age" min="1" max="120">
         </div>
 
-        <p></p>
+        <p id="name-error"></p>
 
-        <button type="button" onclick="validateChef()">Start Shift</button>
+        <button type="button" onclick="validateChef()" class="start-btn">Start Shift</button>
     </div>
 
+    <!-- Age Restriction Pop-up Modal -->
+    <dialog id="age-popup" class="age-popup">
+        <div>
+            <div>IMAGE</div>
+            <h2>OOPS!</h2>
+            <p><strong>We are SORRY,</strong><br>
+                This challenge is for junior who are 12 and older</p>
+            <button type="button" onclick="closeAgePopup()" class="start-btn">OK</button>
+        </div>
+    </dialog>
+
+    <script src="../static/js/app.js"></script>
 </body>
 
 </html>
