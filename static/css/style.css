@@ -277,6 +277,19 @@
     margin-top: 8px;
 }
 
+/* This controls the middle image */
+#dish-image {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* This controls the kitchen layout */
+.dish-center {
+    display: flex;
+    align-items: center;
+}
+
 .shelf-zone {
     position: fixed;
     left: 0;

@@ -1,0 +1,75 @@
+{
+  "kitchen": "Asian",
+  "dishes": [
+    {
+      "id": 1,
+      "name": "Chicken Fried Rice",
+      "difficulty": "Medium",
+      "ingredients": [
+        "rice",
+        "chicken",
+        "carrot",
+        "egg",
+        "soy sauce"
+      ],
+      "image": "../images/asian/soy-sauce.png",
+      "ecoTip": "Use leftover rice for fried rice or rice balls."
+    },
+    {
+      "id": 2,
+      "name": "Teriyaki Chicken",
+      "difficulty": "Medium",
+      "ingredients": [
+        "chicken",
+        "teriyaki sauce",
+        "garlic",
+        "ginger",
+        "sesame seeds"
+      ],
+      "image": "../images/asian/sesame-seeds.png",
+      "ecoTip": "Use leftover chicken in wraps or salads."
+    },
+    {
+      "id": 3,
+      "name": "Vegetable Stir Fry",
+      "difficulty": "Easy",
+      "ingredients": [
+        "broccoli",
+        "bell pepper",
+        "carrot",
+        "onion",
+        "soy sauce"
+      ],
+      "image": "../images/asian/soy-sauce.png",
+      "ecoTip": "Use leftover vegetables in soups or noodles."
+    },
+    {
+      "id": 4,
+      "name": "Ramen",
+      "difficulty": "Hard",
+      "ingredients": [
+        "noodles",
+        "chicken",
+        "egg",
+        "green onion",
+        "miso paste"
+      ],
+      "image": "../images/asian/miso-paste.png",
+      "ecoTip": "Use leftover broth as a base for another soup."
+    },
+    {
+      "id": 5,
+      "name": "Sushi Rolls",
+      "difficulty": "Hard",
+      "ingredients": [
+        "sushi rice",
+        "nori",
+        "cucumber",
+        "salmon",
+        "sesame seeds"
+      ],
+      "image": "../images/asian/sesame-seeds.png",
+      "ecoTip": "Use leftover rice for another sushi roll or rice bowl."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "kitchen": "Bakery",
+  "dishes": [
+    {
+      "id": 1,
+      "name": "Chocolate Chip Cookies",
+      "difficulty": "Easy",
+      "ingredients": [
+        "flour",
+        "butter",
+        "sugar",
+        "egg",
+        "chocolate chips"
+      ],
+      "image": "../images/bakery/chocolate-chips.png",
+      "ecoTip": "Use leftover chocolate chips in muffins or pancakes."
+    },
+    {
+      "id": 2,
+      "name": "Blueberry Muffins",
+      "difficulty": "Medium",
+      "ingredients": [
+        "flour",
+        "sugar",
+        "milk",
+        "butter",
+        "blueberries"
+      ],
+      "image": "../images/bakery/blueberries.png",
+      "ecoTip": "Use extra blueberries in smoothies or yogurt."
+    },
+    {
+      "id": 3,
+      "name": "Banana Bread",
+      "difficulty": "Medium",
+      "ingredients": [
+        "flour",
+        "sugar",
+        "eggs",
+        "butter",
+        "banana"
+      ],
+      "image": "../images/bakery/banana.png",
+      "ecoTip": "Use overripe bananas to reduce food waste."
+    },
+    {
+      "id": 4,
+      "name": "Red Velvet Cupcakes",
+      "difficulty": "Hard",
+      "ingredients": [
+        "flour",
+        "sugar",
+        "cocoa powder",
+        "egg",
+        "food coloring"
+      ],
+      "image": "../images/bakery/food-coloring.png",
+      "ecoTip": "Use leftover frosting to decorate other baked treats."
+    },
+    {
+      "id": 5,
+      "name": "Apple Pie",
+      "difficulty": "Hard",
+      "ingredients": [
+        "flour",
+        "butter",
+        "sugar",
+        "cinnamon",
+        "apple"
+      ],
+      "image": "../images/bakery/apple.png",
+      "ecoTip": "Use extra apples in oatmeal or pancakes."
+    }
+  ]
+}
