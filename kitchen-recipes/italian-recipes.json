@@ -1,0 +1,75 @@
+{
+  "kitchen": "Italian",
+  "dishes": [
+    {
+      "id": 1,
+      "name": "Margherita Pizza",
+      "difficulty": "Medium",
+      "ingredients": [
+        "pizza dough",
+        "tomato sauce",
+        "mozzarella",
+        "parsley",
+        "basil"
+      ],
+      "image": "../images/italian/basil.png",
+      "ecoTip": "Use leftover tomato sauce for another meal."
+    },
+    {
+      "id": 2,
+      "name": "Spaghetti Bolognese",
+      "difficulty": "Medium",
+      "ingredients": [
+        "spaghetti",
+        "minced beef",
+        "tomato sauce",
+        "onion",
+        "garlic"
+      ],
+      "image": "../images/italian/garlic.png",
+      "ecoTip": "Save leftover pasta for another dish."
+    },
+    {
+      "id": 3,
+      "name": "Lasagna",
+      "difficulty": "Hard",
+      "ingredients": [
+        "lasagna sheets",
+        "minced beef",
+        "tomato sauce",
+        "mozzarella",
+        "parmesan"
+      ],
+      "image": "../images/italian/parmesan.png",
+      "ecoTip": "Use leftover vegetables in your lasagna filling."
+    },
+    {
+      "id": 4,
+      "name": "Ravioli",
+      "difficulty": "Hard",
+      "ingredients": [
+        "flour",
+        "eggs",
+        "ricotta cheese",
+        "spinach",
+        "olive oil"
+      ],
+      "image": "../images/italian/olive-oil.png",
+      "ecoTip": "Use leftover spinach in soups or salads."
+    },
+    {
+      "id": 5,
+      "name": "Tiramisu",
+      "difficulty": "Medium",
+      "ingredients": [
+        "ladyfingers",
+        "mascarpone",
+        "coffee",
+        "cocoa powder",
+        "eggs"
+      ],
+      "image": "../images/italian/eggs.png",
+      "ecoTip": "Use leftover coffee in smoothies or desserts."
+    }
+  ]
+}

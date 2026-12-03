@@ -1,0 +1,54 @@
+{
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "Pineapple",
+      "image": "../images/ingredients/pineapple.png"
+    },
+    {
+      "id": 2,
+      "name": "Marshmallows",
+      "image": "../images/ingredients/marshmallows.png"
+    },
+    {
+      "id": 3,
+      "name": "Peanut Butter",
+      "image": "../images/ingredients/peanut-butter.png"
+    },
+    {
+      "id": 4,
+      "name": "Cucumber",
+      "image": "../images/ingredients/cucumber.png"
+    },
+    {
+      "id": 5,
+      "name": "Strawberries",
+      "image": "../images/ingredients/strawberries.png"
+    },
+    {
+      "id": 6,
+      "name": "Watermelon",
+      "image": "../images/ingredients/watermelon.png"
+    },
+    {
+      "id": 7,
+      "name": "Marshmallows",
+      "image": "../images/ingredients/marshmallows.png"
+    },
+    {
+      "id": 8,
+      "name": "Avocado",
+      "image": "../images/ingredients/avocado.png"
+    },
+    {
+      "id": 9,
+      "name": "Chocolate",
+      "image": "../images/ingredients/chocolate.png"
+    },
+    {
+      "id": 10,
+      "name": "Coconut",
+      "image": "../images/ingredients/coconut.png"
+    }
+  ]
+}
