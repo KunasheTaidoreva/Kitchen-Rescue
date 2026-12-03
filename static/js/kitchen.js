@@ -238,20 +238,31 @@ async function showIngredients() {
 
 
     // Displaying wrong ingredients
+    let randomArray=[];// To store random wrong ingredient indexes and avoid duplicateslet randomArray=[];// To store random wrong ingredient indexes and avoid duplicates
     for (let card = 0; card < 3; card++) {
 
+        let randomWrongIndex= Math.floor(Math.random() * 10);
+        console.log(randomWrongIndex);
+
+        if (!randomArray.includes(randomWrongIndex)) {
+            randomArray.push(randomWrongIndex);
+        } else{
+            card--; // Decrement card to retry this iteration
+            continue; // Skip the rest of the loop and go to the next iteration
+        }
+        
+        
         let shelfCard = document.querySelector(`.shelf-card${cardsNum[card]}`);
 
         let shelfImage = shelfCard.querySelector(".shelf-img");
 
         let shelfText = shelfCard.querySelector("span");
 
-        shelfText.textContent = wrongIngredients.ingredients[card].name;
+        shelfText.textContent = wrongIngredients.ingredients[randomArray[card]].name;
 
-        shelfImage.setAttribute("src", wrongIngredients.ingredients[card].image);
+        shelfImage.setAttribute("src", wrongIngredients.ingredients[randomArray[card]].image);
 
-        shelfImage.setAttribute("alt", wrongIngredients.ingredients[card].name);
-
+        shelfImage.setAttribute("alt", wrongIngredients.ingredients[randomArray[card]].name);
 
         let ActiveDish = document.querySelector("#dish-image");
 
