@@ -56,20 +56,31 @@
     <!-- Instructions Pop-up Modal (Shows automatically on load) -->
     <dialog id="instructions-popup" class="common-popup">
         <div>
-            <button type="button" onclick="closeInstructions()" aria-label="Close Instructions">X</button>
-            <h2>INSTRUCTIONS</h2>
-            <p>Welcome to Kitchen Rescue! Choose a kitchen to begin your shift.</p>
-            <ul>
-                <li>Each shift has <strong>5 dishes</strong> waiting to be rescued.</li>
-                <li>Look at the ingredients already on the counter and pick the <strong>1 missing ingredient</strong>.
-                </li>
-                <li>Click <strong>Bake Dish!</strong> to earn points and learn a zero-waste eco tip.</li>
-                <li>Be careful—<strong>3 wrong ingredients</strong> fill the Waste Meter and end your shift!</li>
-            </ul>
-            <div>
-                <img src="" alt="image">
-                <p>Cut food waste, save ingredients, and aim for the Top 5 Leaderboard!</p>
-            </div>
+            <button type="button" onclick="closeInstructions()" aria-label="Close Instructions"
+                class="close-btn">X</button>
+            <h2 class="popup-title">INSTRUCTIONS</h2>
+            <p class="popup-title">Welcome to Kitchen Rescue! Choose a kitchen to begin your shift.</p>
+
+            <table style="width:600px">
+                <tr>
+                    <td style="width: 20%;">
+                        <img src="/images/chef.png" alt="chef" class="popup-img-chef">
+                    </td>
+                    <td style="width: 60%;">
+                        <ul>
+                            <li>Each shift has <strong>5 dishes</strong> waiting to be rescued.</li>
+                            <li>Look at the ingredients already on the counter and pick the <strong>1 missing
+                                    ingredient</strong>.</li>
+                            <li>Click <strong>Bake Dish!</strong> to earn points and learn a zero-waste eco tip.</li>
+                            <li>Be careful! <strong>3 wrong ingredients</strong> fill the Waste Meter and end your
+                                shift!</li>
+                        </ul>
+                    </td>
+                </tr>
+            </table>
+
+            <p class="popup-footer-text popup-title">Cut food waste, save ingredients, and aim for the Top 5
+                Leaderboard!</p>
         </div>
     </dialog>
 
