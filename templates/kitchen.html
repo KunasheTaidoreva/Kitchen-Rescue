@@ -68,7 +68,7 @@
 
                     <div id="dish-stage" class="ing-card">
                         <img id="dish-image" src="../images/placeholder.png" alt="Pick 1" />
-                        
+
                     </div>
                 </section>
             </div>
@@ -95,7 +95,7 @@
                 </div>
 
                 <div>
-                    <button type="button" id="bake-btn" class="bake-btn" onclick="checkDish()">
+                    <button type="button" id="bake-btn" class="start-btn" onclick="checkDish()">
                         BAKE DISH!
                     </button>
                 </div>
@@ -105,37 +105,40 @@
 
     <dialog id="rescued-popup" class="common-popup">
         <div>
-            <button type="button" onclick="closeRescuedPopup()" aria-label="Close">
+            <button type="button" onclick="closeRescuedPopup()" aria-label="Close" class="close-btn">
                 X
             </button>
-            <div>image</div>
-            <h2>DISH RESCUED!</h2>
-            <p><strong id="points-earned">+100 PTS (Person 2)</strong></p>
-            <div>✓</div>
-            <p id="eco-tip-text">Zero-waste tip goes here. (Person 2)</p>
-            <button type="button" id="next-dish-btn" onclick="nextDish(), closeRescuedPopup()">
-                NEXT DISH (Person 2)
-            </button>
-            <div id="rescued-footer-nav">
-                <button type="button" onclick="goToPage('index.html')" class="icon-btn">
-                    <img src="../images/home.png" alt="home" />
+            <h2 class="popup-title">DISH RESCUED!</h2>
+            <p class="popup-title"><strong id="points-earned"></strong></p>
+            <div>
+                <img src="../images/rescued.png" alt="dish" class="popup-img-chef-2" />
+            </div>
+            <p id="eco-tip-text">Zero-waste tip goes here.</p>
+            <div class="rescued-actions-row">
+                <button type="button" id="next-dish-btn" onclick="nextDish(); closeRescuedPopup();" class="start-btn">
+                    NEXT DISH
                 </button>
-                <button type="button" onclick="goToPage('leaderboard.html')" class="icon-btn">
-                    <img src="../images/star.png" alt="star" />
-                </button>
+                <div id="rescued-footer-nav">
+                    <button type="button" onclick="goToPage('index.html')" class="icon-btn">
+                        <img src="../images/home.png" alt="home" />
+                    </button>
+                    <button type="button" onclick="goToPage('leaderboard.html')" class="icon-btn">
+                        <img src="../images/star.png" alt="star" />
+                    </button>
+                </div>
             </div>
         </div>
     </dialog>
 
     <dialog id="gameover-popup">
         <div>
-            <button type="button" onclick="closeGameOverPopup()" aria-label="Close">X</button>
+            <button type="button" onclick="closeGameOverPopup()" aria-label="Close" class="close-btn">X</button>
             <div>image</div>
             <p>Oh! no you have</p>
             <p>Wasted too much food</p>
             <h2>GAME OVER!</h2>
             <button type="button" onclick="restartShift()">
-                TRY AGAIN (Person 2)
+                TRY AGAIN
             </button>
             <button type="button" onclick="goToPage('leaderboard.html')">
                 LEADERBOARD
@@ -143,49 +146,94 @@
         </div>
     </dialog>
 
-<dialog id="KitchenFinished-popup">
+    <dialog id="KitchenFinished-popup">
         <div>
-            <button type="button" onclick="closeKitchenFinishedPopup()" aria-label="Close">X</button>
-            <div>image</div>
-            <p>Woow!!!!!!!</p>
-            <p>You really know how to cook!</p>
-            <h2>KITCHEN FINISHED!</h2>
-            <button type="button" onclick="restartShift()">
-                PLAY AGAIN!!!
-            </button>
-            <button type="button" onclick="goToPage('leaderboard.html')">
-                LEADERBOARD
-            </button>
+            <button type="button" onclick="closeKitchenFinishedPopup()" aria-label="Close" class="close-btn">X</button>
+            <p class="popup-title"><strong>Congratulations!!</strong> You have completed the kitchen and rescued all the
+                dishes!</p>
+            <p>Now you can try again to improve your score or check the leaderboard!</p>
+            </p>
+            <h2 class="popup-title">KITCHEN FINISHED!</h2>
+            <div class="popup-img-row">
+                <img src="/images/congrats.png" alt="congrats" class="popup-img-congrats">
+            </div>
+            <div class="popup-btn-row">
+                <div>
+                    <button type="button" onclick="restartShift()" class="start-btn">
+                        PLAY AGAIN!!!
+                    </button>
+                </div>
+                <div>
+                    <button type="button" onclick="goToPage('leaderboard.html')" class="start-btn">
+                        LEADERBOARD
+                    </button>
+                </div>
+            </div>
         </div>
     </dialog>
 
     <dialog id="WrongIngredient-popup">
         <div>
-            <button type="button" onclick="closeWrongIngredientPopup()" aria-label="Close">X</button>
-            <h2>WRONG INGREDIENT!</h2>
-            <button type="button" onclick="closeWrongIngredientPopup(), placeholderImage()">
-                TRY AGAIN!!!
-            </button>
-            <button type="button" onclick="goToPage('leaderboard.html')">
-                LEADERBOARD
-            </button>
+            <button type="button" onclick="closeWrongIngredientPopup()" aria-label="Close" class="close-btn">X</button>
+            <h2 class="popup-title">WRONG INGREDIENT!</h2>
+            <table style="width: 600px;">
+                <tr>
+                    <td>
+                        <img src="/images/sadCheff.png" alt="sadCheff" class="popup-img-chef-2">
+                    </td>
+                    <td>
+                        <p class="popup-title">Oops! That ingredient doesn't belong in this dish. Try again!</p>
+                    </td>
+                </tr>
+            </table>
+            <div class="popup-btn-row">
+                <div>
+                    <button type="button" onclick="closeWrongIngredientPopup(), placeholderImage()" class="start-btn">
+                        TRY AGAIN!!!
+                    </button>
+                </div>
+                <div>
+                    <button type="button" onclick="goToPage('leaderboard.html')" class="start-btn">
+                        LEADERBOARD
+                    </button>
+                </div>
+            </div>
+
+
         </div>
     </dialog>
 
-    <dialog id="instructions-popup">
+    <dialog id="instructions-popup" class="common-popup">
         <div>
-            <button type="button" onclick="closeInstructions()" aria-label="Close Instructions">
-                X
-            </button>
-            <h2>INSTRUCTIONS</h2>
-            <p>
-                Pick the 1 missing ingredient to rescue the dish and click
-                <strong>BAKE DISH!</strong>. Three wrong picks fill the Waste Meter!
-            </p>
+            <button type="button" onclick="closeInstructions()" aria-label="Close Instructions"
+                class="close-btn">X</button>
+            <h2 class="popup-title">INSTRUCTIONS</h2>
+            <p class="popup-title">Welcome to Kitchen Rescue! Choose a kitchen to begin your shift.</p>
+
+            <table style="width:600px">
+                <tr>
+                    <td style="width: 20%;">
+                        <img src="/images/chef.png" alt="chef" class="popup-img-chef">
+                    </td>
+                    <td style="width: 60%;">
+                        <ul>
+                            <li>Each shift has <strong>5 dishes</strong> waiting to be rescued.</li>
+                            <li>Look at the ingredients already on the counter and pick the <strong>1 missing
+                                    ingredient</strong>.</li>
+                            <li>Click <strong>Bake Dish!</strong> to earn points and learn a zero-waste eco tip.</li>
+                            <li>Be careful! <strong>3 wrong ingredients</strong> fill the Waste Meter and end your
+                                shift!</li>
+                        </ul>
+                    </td>
+                </tr>
+            </table>
+
+            <p class="popup-footer-text popup-title">Cut food waste, save ingredients, and aim for the Top 5
+                Leaderboard!</p>
         </div>
     </dialog>
 
-    
+
 </body>
 
 </html>
