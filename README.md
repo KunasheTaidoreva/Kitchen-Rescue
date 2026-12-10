@@ -42,12 +42,11 @@ This project supports **SDG 12: Responsible Consumption and Production** by teac
 ## 6. How to Run the Project
 
 1. Install Python.
-2. Open the project folder.
-3. Create and activate a virtual environment.
-4. Install dependencies:
-
+2. Clone the project from github.
+3. Open the project folder.
+4. Install flask using the command below:
 ```bash
-pip install -r requirements.txt
+pip install flask
 ```
 
 5. Run the Flask application:
@@ -56,7 +55,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-6. Open the application at:
+6. Open the application locally at:
 
 `http://127.0.0.1:5000`
 
@@ -68,8 +67,8 @@ python app.py
 | POST | `/api/scores` | Save player score |
 | GET | `/api/leaderboard` | Retrieve Top 5 scores |
 
-## 8. Team Contributions
+## 8. Team Contributions and roles
 
-- Person 1: HTML, CSS, page layouts, navigation and age validation.
-- Person 2: Game mechanics, recipe data, scoring and Food Waste Meter.
-- Person 3: Flask backend, JSON storage, API integration, leaderboard and testing.
+- Tharushi Himaya: HTML, CSS, page layouts, navigation and age validation.
+- Kunashe Taidoreva: Game mechanics, recipe data, scoring and Food Waste Meter.
+- Anh Tran: Flask backend, JSON storage, API integration, leaderboard and testing.
