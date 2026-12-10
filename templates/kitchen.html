@@ -132,17 +132,31 @@
 
     <dialog id="gameover-popup">
         <div>
-            <button type="button" onclick="closeGameOverPopup()" aria-label="Close" class="close-btn">X</button>
-            <div>image</div>
-            <p>Oh! no you have</p>
-            <p>Wasted too much food</p>
-            <h2>GAME OVER!</h2>
-            <button type="button" onclick="restartShift()">
-                TRY AGAIN
-            </button>
-            <button type="button" onclick="goToPage('leaderboard.html')">
-                LEADERBOARD
-            </button>
+            <button type="button" onclick="closeGameOverPopup()" aria-label="Close" class="close-btn">X</button>            
+            <h2 class="popup-title">GAME OVER!</h2>
+            <table style="width: 600px;">
+                <tr>
+                    <td>
+                        <img src="../images/sadCheff.png" alt="sadCheff" class="popup-img-chef-2">
+                    </td>
+                    <td>
+                        <p class="popup-title">Oh no! You have wasted too much food and your shift is over.</p>
+                    </td>
+                </tr>
+            </table>            
+            <div class="popup-btn-row">
+                <div>
+                    <button type="button" onclick="restartShift()" class="start-btn">
+                        PLAY AGAIN!!!
+                    </button>
+                </div>
+                <div>
+                    <button type="button" onclick="goToPage('leaderboard.html')" class="start-btn">
+                        LEADERBOARD
+                    </button>
+                </div>
+            </div>
+            
         </div>
     </dialog>
 
