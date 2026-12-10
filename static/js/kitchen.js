@@ -14,7 +14,7 @@ let ingredientList = document.querySelector("#ingredients-checklist");
 
 function placeholderImage() {
     const dishImage = document.querySelector("#dish-image");
-    if (dishImage) dishImage.src = "/images/placeholder.png";
+    if (dishImage) dishImage.src = "../images/placeholder.png";
 }
 
 function goToPage(url) {
@@ -157,7 +157,7 @@ function restartShift() {
 
 async function showIngredients() {
     try {
-        const response = await fetch(`/kitchen-recipes/${kitchen}-recipes.json`);
+        const response = await fetch(`../kitchen-recipes/${kitchen}-recipes.json`);
 
         if (!response.ok) {
             throw new Error("Unable to load kitchen recipes.");
@@ -166,7 +166,7 @@ async function showIngredients() {
         const data = await response.json();
         kitchenRecipes = data;
 
-        const wrongResponse = await fetch("/kitchen-recipes/wrong-recipes.json");
+        const wrongResponse = await fetch("../kitchen-recipes/wrong-recipes.json");
 
         if (!wrongResponse.ok) {
             throw new Error("Unable to load wrong ingredients.");
@@ -275,7 +275,7 @@ async function showIngredients() {
 }
 
 async function file() {
-    const response = await fetch(`/kitchen-recipes/${kitchen}-recipes.json`);
+    const response = await fetch(`../kitchen-recipes/${kitchen}-recipes.json`);
 
     if (!response.ok) {
         throw new Error("Unable to load recipe file.");
@@ -352,7 +352,7 @@ async function nextDish() {
         const dishImage = document.querySelector("#dish-image");
 
         if (dishImage) {
-            dishImage.src = "/images/placeholder.png";
+            dishImage.src = "../images/placeholder.png";
         }
 
         await showIngredients();
