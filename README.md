@@ -55,11 +55,12 @@ pip install flask
 python app.py
 ```
 
-6. Open the application locally at:
+6. 
+Open the application locally at:
 
 `http://127.0.0.1:5000`
 
- *link to the application published online
+link to the application published online:
 `https://kitchen-rescue-8rlk.onrender.com`
 
 ## 7. API Endpoints
